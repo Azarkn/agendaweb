@@ -1,5 +1,5 @@
 <?php
-/* api.php · P10 · mis eventos en JSON */
+/* api.php · P10 · mis eventos en JSON, con filtros q y categoria */
 
 session_start();
 
