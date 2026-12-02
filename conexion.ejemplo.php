@@ -7,5 +7,6 @@ try {
     $mysqli->set_charset("utf8mb4");
 } catch (mysqli_sql_exception $e) {
     error_log('AgendaWeb: ' . $e->getMessage());
+    http_response_code(500);
     die("No se pudo conectar a la base de datos.");
 }
